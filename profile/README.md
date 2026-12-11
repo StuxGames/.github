@@ -31,8 +31,8 @@ Stux.Games exists to build fun games and to share the infrastructure behind them
 |---|---|
 | 🐱&nbsp;[Purrxel Parade](https://parade.purrxel.net) | A cosy snake-cat puzzle game: send hungry cats round the track to eat pixel-art pictures one colour at a time. Free in your browser. |
 | 🫖&nbsp;Purruddle | A cosy puzzle game about a cat that's a liquid: pour it, squeeze it through gaps and let it settle into cups, jars and bottles. Coming soon. |
-| 🐦&nbsp;[Flappie Race](https://github.com/StuxGames/FlappieRace) | An open-source multiplayer game made with Godot, with an in-game server browser and official game servers. |
-| 🏓&nbsp;[MultiPong](https://github.com/StuxGames/MultiPong) | A fast paddle-and-ball game for up to four players: online with friends, two on one device, or against the computer. Free in your browser. Coming soon. |
+| 🐦&nbsp;Flappie Race | A multiplayer racing game made with Godot, with an in-game server browser and official game servers. Coming soon. |
+| 🏓&nbsp;MultiPong | A fast paddle-and-ball game for up to four players: online with friends, two on one device, or against the computer. Free in your browser. Coming soon. |
 
 ### Open-Source Game Tools
 
