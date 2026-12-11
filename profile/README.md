@@ -42,7 +42,6 @@ Built for Flappie Race, and generic enough to back any multiplayer game.
 |---|---|
 | 📋&nbsp;[GameServerList](https://github.com/StuxGames/GameServerList) | A game server list API for in-game server browsers, written in Rust with Axum. Servers connect over WebSockets and update their state in real time. |
 | 🐳&nbsp;[GameServerManager](https://github.com/StuxGames/GameServerManager) | A game server manager API, written in Python with FastAPI, that runs each server instance in Docker so game clients can request a server. |
-| 🧩&nbsp;[FlappieRaceBackend](https://github.com/StuxGames/FlappieRaceBackend) | Flappie Race's backend: the server list and server manager, run together with Docker Compose behind an HTTPS proxy. |
 
 ### Templates
 
