@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Date Versioning](https://datevers.ing) since v26.10.23 (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.11-2
+
+### Changed
+
+- **Our Sites**: stux.games now holds every game and tool, so its row says so, and the Stux.Games Games row
+  (games.stux.games, which now redirects there) is gone
+
 ## v26.12.11-1
 
 ### Added
